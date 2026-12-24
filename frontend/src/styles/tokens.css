@@ -1,0 +1,42 @@
+/* Colours, type and spacing. Cobalt marks what you can act on. Green, amber and red are
+   kept for one thing: whether money is paid, due or late. */
+@font-face {
+  /* Only the taka sign, drawn to the height of the figures beside it. */
+  font-family: 'Taka'; src: url('@fontsource-variable/noto-sans-bengali/files/noto-sans-bengali-bengali-wght-normal.woff2') format('woff2');
+  font-weight: 100 900; font-display: swap; unicode-range: U+09F3; size-adjust: 104%;
+}
+:root {
+  color-scheme: light;
+  --font: 'Taka', 'Figtree Variable', system-ui, -apple-system, 'Segoe UI', 'Nirmala UI', 'Noto Sans Bengali', sans-serif;
+  --display: 'Taka', 'Outfit Variable', 'Figtree Variable', system-ui, 'Segoe UI', 'Nirmala UI', 'Noto Sans Bengali', sans-serif;
+  --bg: #f4f5f8; --surface: #fff; --sunk: #eff1f6; --line: #e6e8ef; --line-strong: #cdd2df;
+  --ink: #131a33; --ink-2: #474f69; --ink-3: #646c86;
+  --accent: #2456e6; --accent-hover: #1a45c4; --accent-ink: #1d4bcf; --accent-soft: #e7edff;
+  --rail: #101a42; --rail-2: #1b2758; --rail-ink: #fff; --rail-dim: #b2bcdf;
+  --ok: #178650; --ok-soft: #ddf5e8; --ok-ink: #12663c;
+  --warn: #f0a51f; --warn-soft: #fff0cf; --warn-ink: #7c4f00;
+  --bad: #d63838; --bad-soft: #ffe7e5; --bad-ink: #b02626;
+  --info: #7a5bd0; --info-soft: #efeafd; --info-ink: #5a3fae;
+  --m2: #ffb02e;
+  --shadow: 0 1px 2px rgb(19 26 51 / .04), 0 6px 20px -12px rgb(19 26 51 / .16);
+  --shadow-lg: 0 24px 60px rgb(16 24 60 / .26), 0 4px 14px rgb(16 24 60 / .1);
+  --r-sm: 8px; --r: 11px; --r-lg: 18px;
+  /* The street */
+  --sky-1: #a9d3ff; --sky-2: #dcedff; --sky-3: #fff0d6; --sky-ink: #13204d; --sun: #ffc44d; --cloud: #fff;
+  --far: #b9d3f3; --hill: #a5c9b0; --leaf: #4ea46f; --leaf-2: #3b8c5c; --trunk: #7b5a45; --path: #e9e2d6; --road: #5b6485;
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #131314; --surface: #1d1d1f; --sunk: #28282b; --line: #313135; --line-strong: #4a4a50;
+  --ink: #f1f1f3; --ink-2: #bcbcc2; --ink-3: #9d9da4;
+  --accent: #3f6cf0; --accent-hover: #5880f5; --accent-ink: #a6bdff; --accent-soft: #252d47;
+  --rail: #18181a; --rail-2: #29292d; --rail-ink: #f1f1f3; --rail-dim: #ababb2;
+  --ok: #258552; --ok-soft: #1d3629; --ok-ink: #86dcb0;
+  --warn: #dd9a28; --warn-soft: #3b2f19; --warn-ink: #f2c67c;
+  --bad: #cc4540; --bad-soft: #432524; --bad-ink: #f9aaa4;
+  --info: #8f78d6; --info-soft: #2f2942; --info-ink: #c9bbf5;
+  --m2: #c98d2b;
+  --shadow: none; --shadow-lg: 0 24px 60px rgb(0 0 0 / .6);
+  --sky-1: #161a2e; --sky-2: #232a47; --sky-3: #3a3a5c; --sky-ink: #f4f5fb; --sun: #f3ecd2; --cloud: #353d5e;
+  --far: #1d233c; --hill: #1c2c2c; --leaf: #2b5a45; --leaf-2: #214838; --trunk: #4a3b34; --path: #3c3c44; --road: #232329;
+}
